@@ -1,4 +1,9 @@
 
+/* ========================================
+   THE MEMORY JOURNAL
+   Calm editorial design
+======================================== */
+
 :root {
     --ivory: #f5f2eb;
     --paper: #fbfaf6;
@@ -27,8 +32,14 @@ body {
     font-size: 15px;
 }
 
+img {
+    max-width: 100%;
+}
 
-/* HEADER AND NAVIGATION */
+
+/* ========================================
+   HEADER AND NAVIGATION
+======================================== */
 
 .site-header {
     min-height: 76px;
@@ -81,7 +92,9 @@ body {
 }
 
 
-/* HERO */
+/* ========================================
+   HERO SECTION
+======================================== */
 
 .hero {
     min-height: 610px;
@@ -182,7 +195,9 @@ body {
 }
 
 
-/* INTRODUCTION STRIP */
+/* ========================================
+   INTRODUCTION STRIP
+======================================== */
 
 .intro-line {
     min-height: 54px;
@@ -205,7 +220,9 @@ body {
 }
 
 
-/* ARTICLE LAYOUT */
+/* ========================================
+   ARTICLE SECTIONS
+======================================== */
 
 .article-section {
     display: grid;
@@ -216,9 +233,13 @@ body {
     background: var(--ivory);
 }
 
+/* Alternate subtle backgrounds */
+
 .article-section:nth-of-type(even) {
     background: var(--paper);
 }
+
+/* Reverse the image and text positions */
 
 .article-section.reverse .image-column {
     order: 2;
@@ -228,8 +249,12 @@ body {
     order: 1;
 }
 
-.image-column,
-.text-column {
+
+/* ========================================
+   IMAGE DESIGN
+======================================== */
+
+.image-column {
     min-width: 0;
 }
 
@@ -256,9 +281,12 @@ body {
 }
 
 
-/* ARTICLE TYPOGRAPHY */
+/* ========================================
+   ARTICLE TEXT
+======================================== */
 
 .text-column {
+    min-width: 0;
     max-width: 550px;
 }
 
@@ -289,8 +317,7 @@ body {
     font-weight: 500;
 }
 
-.text-column > p:not(.section-index),
-.conclusion > p:not(.section-index):not(.closing-line) {
+.text-column > p:not(.section-index) {
     margin-bottom: 17px;
     color: #625e56;
     font-size: 14px;
@@ -309,7 +336,9 @@ blockquote {
 }
 
 
-/* CONCLUSION */
+/* ========================================
+   CONCLUSION
+======================================== */
 
 .conclusion {
     padding: 100px 18%;
@@ -349,7 +378,9 @@ blockquote {
 }
 
 
-/* FOOTER */
+/* ========================================
+   FOOTER
+======================================== */
 
 .site-footer {
     min-height: 105px;
@@ -377,9 +408,12 @@ blockquote {
 }
 
 
-/* TABLET */
+/* ========================================
+   TABLET RESPONSIVENESS
+======================================== */
 
 @media (max-width: 900px) {
+
     .site-header {
         flex-wrap: wrap;
     }
@@ -426,9 +460,12 @@ blockquote {
 }
 
 
-/* MOBILE */
+/* ========================================
+   MOBILE RESPONSIVENESS
+======================================== */
 
 @media (max-width: 560px) {
+
     .site-header {
         padding: 18px 6%;
     }
