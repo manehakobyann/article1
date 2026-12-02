@@ -1,0 +1,384 @@
+
+/* =================================
+   THE CULTURE EDIT
+   Colourful Nostalgia Magazine
+================================= */
+
+:root {
+  --coral: #e77d68;
+  --dark-coral: #b94f43;
+  --yellow: #f4d36e;
+  --blue: #83afc5;
+  --lavender: #b5a0c9;
+  --cream: #fff8ed;
+  --dark: #40332f;
+  --white: #ffffff;
+
+  --heading-font: "Fraunces", Georgia, serif;
+  --body-font: "DM Sans", Arial, sans-serif;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--cream);
+  color: var(--dark);
+  font-family: var(--body-font);
+  line-height: 1.8;
+}
+
+/* NAVIGATION */
+
+.navigation {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 22px 7%;
+  border-bottom: 1px solid #e8d9c6;
+  background: var(--cream);
+}
+
+.logo,
+.footer-logo {
+  font-weight: 700;
+  font-size: 15px;
+  letter-spacing: 2px;
+  text-decoration: none;
+  color: var(--dark);
+}
+
+.logo span,
+.footer-logo span {
+  color: var(--coral);
+}
+
+.issue,
+.nav-link {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.nav-link {
+  color: var(--dark-coral);
+  text-decoration: none;
+}
+
+/* HERO */
+
+.hero {
+  background: var(--yellow);
+  padding: 75px 10% 45px;
+  text-align: center;
+}
+
+.hero-label,
+.section-number {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  color: var(--dark-coral);
+}
+
+.hero h1 {
+  font-family: var(--heading-font);
+  font-size: clamp(48px, 8vw, 105px);
+  line-height: 1.03;
+  font-weight: 800;
+  letter-spacing: -3px;
+  color: var(--dark);
+  margin: 28px 0;
+}
+
+.hero h1 span {
+  color: var(--dark-coral);
+}
+
+.hero-subtitle {
+  font-size: 16px;
+  margin-bottom: 35px;
+}
+
+.hero-image {
+  position: relative;
+  max-width: 1050px;
+  margin: auto;
+}
+
+.hero-image img {
+  width: 100%;
+  height: 480px;
+  object-fit: cover;
+  border-radius: 4px;
+  display: block;
+}
+
+.image-tag {
+  position: absolute;
+  bottom: 18px;
+  left: 18px;
+  background: var(--coral);
+  color: white;
+  padding: 9px 15px;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.hero-caption {
+  max-width: 600px;
+  margin: 20px auto 0;
+  font-family: var(--heading-font);
+  font-style: italic;
+  font-size: 17px;
+}
+
+/* GENERAL ARTICLE */
+
+article {
+  max-width: 1000px;
+  margin: auto;
+  padding: 30px 7%;
+}
+
+.section {
+  padding: 85px 0;
+}
+
+.section h2 {
+  font-family: var(--heading-font);
+  font-size: clamp(32px, 5vw, 55px);
+  line-height: 1.15;
+  margin: 20px 0 28px;
+  letter-spacing: -1px;
+}
+
+.section h2 span {
+  color: var(--dark-coral);
+}
+
+.section p {
+  font-size: 16px;
+  margin-bottom: 20px;
+  max-width: 780px;
+}
+
+.lead {
+  font-size: 19px !important;
+  font-weight: 500;
+  line-height: 1.9;
+}
+
+/* IMAGE STYLING */
+
+.feature-image img,
+.culture-image img,
+.conclusion-image img {
+  width: 100%;
+  height: 440px;
+  object-fit: cover;
+  display: block;
+}
+
+.image-caption {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  padding: 15px 18px;
+  margin-bottom: 35px;
+  background: #f5e5d2;
+  border-left: 4px solid var(--coral);
+  font-size: 12px;
+}
+
+.image-caption strong {
+  font-size: 10px;
+  letter-spacing: 2px;
+  color: var(--dark-coral);
+}
+
+/* QUOTATION */
+
+blockquote {
+  background: var(--lavender);
+  color: var(--dark);
+  padding: 35px;
+  margin: 40px 0 0;
+  font-family: var(--heading-font);
+  font-size: 26px;
+  font-style: italic;
+  line-height: 1.5;
+  border-radius: 3px;
+}
+
+/* MUSIC SECTION */
+
+.music-section {
+  background: #e3eef2;
+  padding: 55px 35px;
+  margin: 20px -35px;
+}
+
+.music-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 35px;
+  align-items: center;
+}
+
+.music-image img {
+  width: 100%;
+  height: 350px;
+  object-fit: cover;
+}
+
+.music-text p {
+  font-size: 15px;
+}
+
+.music-section .image-caption {
+  margin-top: 25px;
+}
+
+/* CULTURE SECTION */
+
+.culture-section {
+  padding-top: 100px;
+}
+
+.culture-image {
+  margin: 30px 0 0;
+}
+
+.culture-image img {
+  height: 420px;
+}
+
+/* REFLECTION */
+
+.reflection {
+  background: #eee7f3;
+  padding: 65px 45px;
+  margin: 20px -35px;
+}
+
+/* CONCLUSION */
+
+.conclusion {
+  padding-bottom: 100px;
+}
+
+.conclusion-image {
+  margin-bottom: 35px;
+}
+
+.final-quote {
+  margin-top: 45px;
+  padding: 35px 25px;
+  background: var(--coral);
+  color: white;
+  font-family: var(--heading-font);
+  font-size: clamp(19px, 3vw, 28px);
+  font-weight: 700;
+  line-height: 1.6;
+  text-align: center;
+  letter-spacing: 1px;
+}
+
+/* FOOTER */
+
+footer {
+  background: var(--dark);
+  color: var(--cream);
+  text-align: center;
+  padding: 55px 20px;
+}
+
+.footer-logo {
+  color: var(--cream);
+  font-size: 18px;
+}
+
+footer p {
+  font-size: 13px;
+  margin-top: 12px;
+}
+
+.copyright {
+  font-size: 10px;
+  letter-spacing: 2px;
+  opacity: 0.6;
+  margin-top: 30px;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 700px) {
+
+  .navigation {
+    padding: 17px 5%;
+  }
+
+  .issue {
+    display: none;
+  }
+
+  .logo {
+    font-size: 12px;
+  }
+
+  .nav-link {
+    font-size: 9px;
+  }
+
+  .hero {
+    padding: 55px 6% 35px;
+  }
+
+  .hero h1 {
+    letter-spacing: -1px;
+  }
+
+  .hero-image img {
+    height: 300px;
+  }
+
+  article {
+    padding: 15px 6%;
+  }
+
+  .section {
+    padding: 60px 0;
+  }
+
+  .feature-image img,
+  .culture-image img,
+  .conclusion-image img {
+    height: 280px;
+  }
+
+  .music-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .music-section,
+  .reflection {
+    margin-left: -15px;
+    margin-right: -15px;
+    padding: 40px 20px;
+  }
+
+  .music-image img {
+    height: 270px;
+  }
+
+  blockquote {
+    font-size: 21px;
+    padding: 25px;
+  }
+}
